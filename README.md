@@ -431,7 +431,7 @@ Run Vexa:
 cargo run
 ```
 
-## future updates
+### future updates
 
 - Change the input function to accept uppercase and lowercase letters
 
