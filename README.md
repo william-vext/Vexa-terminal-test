@@ -49,7 +49,17 @@ Tell's what happend and why the operation can't be executed
 # Basic Commands:
 
 ## [WARNING]: 
-The letters in the commands must be lowercase, because the input function aren't lowercase, this command don't work: "Create RS file", but this work: "create rs file"
+The letters in the commands must be lowercase, because the input function aren't lowercase
+
+## Example of an incorrect command:
+```bash
+Create RS File
+```
+
+## Example of a correct command:
+```bash
+create rs file
+```
 
 ## Commands: 
 - ## Create file: 
@@ -442,6 +452,8 @@ cargo run
 - Add support for more extensions, especially for more common extensions such as: (txt, json, Java, C#, html, css)
 
 - Accept operations on files or folders containing invalid characters
+
+- Add more explanatory errors to Rust
 
 This is just a test project created to review the author's knowledge Therefore, the project will receive few updates.
 
