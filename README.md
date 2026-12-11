@@ -437,3 +437,7 @@ cargo run
 
 - Add support for more extensions, especially for more common extensions such as: (txt, json, Java, C#, html, css)
 
+- Accept operations on files or folders containing invalid characters
+
+
+
