@@ -430,3 +430,10 @@ Run Vexa:
 ```bash
 cargo run
 ```
+
+## future updates
+
+- Change the input function to accept uppercase and lowercase letters
+
+- Add support for more extensions, especially for more common extensions such as: (txt, json, Java, C#, html, css)
+
