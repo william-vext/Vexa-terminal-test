@@ -302,6 +302,10 @@ after this the terminal will ask the file name
 
 - 8° -> if your file or folder have invalid characters any operation is impossible
 
+- 9° -> few explanatory errors for Rust
+
+- 10° -> The terminal doesn't have Cargo
+
 
 # How to run Vexa:
 
